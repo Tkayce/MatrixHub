@@ -1,0 +1,48 @@
+{
+  "expo": {
+    "name": "MatrixHub",
+    "slug": "MatrixHub",
+    "version": "1.0.0",
+    "orientation": "default",
+    "icon": "./assets/MatrixHub.png",
+    "scheme": "matrixhub",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "foregroundImage": "./assets/images/MatrixHub.png",
+        "backgroundImage": "./assets/images/MatrixHub.png",
+        "monochromeImage": "./assets/images/MatrixHub.png"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/MatrixHub.png"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/images/MatrixHub.png",
+          "imageWidth": 200,
+          "resizeMode": "contain",
+          "backgroundColor": "#ffffff",
+          "dark": {
+            "backgroundColor": "#000000"
+          }
+        }
+      ]
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}
