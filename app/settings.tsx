@@ -325,7 +325,7 @@ export default function Settings() {
                 // You can replace this with your preferred method
                 // For now, open as a web link (if hosted) or show alert
                 // Example: Linking.openURL('https://yourdomain.com/privacy')
-                Linking.openURL('https://yourdomain.com/privacy');
+                Linking.openURL('https://sites.google.com/view/matrixhubb/home');
               }}
               style={({ pressed }) => [
                 s`flex-row items-center`,
